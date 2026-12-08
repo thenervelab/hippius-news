@@ -38,21 +38,21 @@ node_modules/
 
 # Ignore Mainroad theme files
 # NPM
-/themes/mainraod/node_modules/
-/themes/mainraod/npm-debug.log
+/themes/mainroad/node_modules/
+/themes/mainroad/npm-debug.log
 
 # IDE
-/themes/mainraod/.idea
-/themes/mainraod/*.sublime-project
-/themes/mainraod/*.sublime-workspace
-/themes/mainraod/.vscode/*
+/themes/mainroad/.idea
+/themes/mainroad/*.sublime-project
+/themes/mainroad/*.sublime-workspace
+/themes/mainroad/.vscode/*
 
 # OS
-/themes/mainraod/._*
-/themes/mainraod/Thumbs.db
-/themes/mainraod//themes/mainraod/.DS_Store
-/themes/mainraod/.Trashes
-/themes/mainraod/.Spotlight-V100
-/themes/mainraod/.AppleDouble
-/themes/mainraod/.LSOverride
-/themes/mainraod/Desktop.ini
+/themes/mainroad/._*
+/themes/mainroad/Thumbs.db
+/themes/mainroad/.DS_Store
+/themes/mainroad/.Trashes
+/themes/mainroad/.Spotlight-V100
+/themes/mainroad/.AppleDouble
+/themes/mainroad/.LSOverride
+/themes/mainroad/Desktop.ini
